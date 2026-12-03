@@ -69,8 +69,8 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: |
-            docker.io/hasandevpro/cotext-backend:latest
-            docker.io/hasandevpro/cotext-backend:${{ github.sha }}
+            docker.io/hasadevpro/cotext-backend:latest
+            docker.io/hasadevpro/cotext-backend:${{ github.sha }}
 
   # ---------------- VPS DEPLOYMENT ----------------
   deploy:
